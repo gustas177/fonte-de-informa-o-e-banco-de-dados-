@@ -162,6 +162,11 @@ homens ao casa
 
 <img width="1503" height="592" alt="Captura de tela 2026-11-13 212716" src="https://github.com/user-attachments/assets/8878637c-d53d-4e47-a176-a42bd0c8310e" />
 
+CERTIFICADO POWER BI
+
+<img width="585" height="801" alt="image" src="https://github.com/user-attachments/assets/4e452034-6463-454e-ae36-2e902dba0b9e" />
+
+
 
 
 
